@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark;
+}
+
+
+a.active{
+  @apply badge badge-lg badge-outline text-pink-600 border-pink-600 font-medium
+  p-2
+  rounded-3xl
+
+}
+.btn-primary{
+  @apply bg-gradient-to-r from-pink-600 to-red-600 btn-active border-none text-white
+} 
+.btn-primary:hover{
+  @apply opacity-90
+}
+.text-primary{
+   @apply bg-gradient-to-r from-pink-600 to-red-600 bg-clip-text text-transparent
+}
